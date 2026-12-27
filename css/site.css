@@ -369,6 +369,7 @@ ul.late p span{white-space:nowrap}
 .dm-pin i{position:absolute;left:0;top:0;transform:translate(-50%,-50%);min-width:28px;height:21px;padding:0 6px;border:1.5px solid #fff;border-radius:11px;box-shadow:0 1px 3px rgb(0 0 0/.3);color:#fff;font:700 11.5px/18px var(--font-body);text-align:center;white-space:nowrap}
 .dm-pin.approx i{border-style:dashed}
 .dm-pin.sel i{z-index:2;border-color:#14181d;transform:translate(-50%,-50%) scale(1.25)}
+.dm-pin span,.dm-stn span,.dm-sub span{position:absolute;white-space:nowrap;pointer-events:none;color:#14181d;text-shadow:0 0 2px #fff,0 0 2px #fff,0 0 3px #fff,0 0 4px #fff,0 0 5px #fff}
 .dm-pin span{left:calc(100% + 4px);top:0;font:600 12.5px/18px var(--font-body)}
 .dm-pin.left span{left:auto;right:calc(100% + 4px)}
 #dm-map.nolabel .dm-pin span,#dm-map.dm-mlo .dm-pin:not(.sel) span{display:none}
